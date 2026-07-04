@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Thank You | Jorilyn Cardenas</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;500;600&family=Material+Symbols+Outlined&display=swap"
+        rel="stylesheet"
+    >
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#496251",
+                        "sage-deep": "#5B6E61",
+                        "gold-leaf": "#E5C66B",
+                        "cream-bg": "#FDFCF8",
+                        "soft-beige": "#F2EFE9"
+                    },
+
+                    fontFamily: {
+                        montserrat: ["Montserrat"],
+                        inter: ["Inter"]
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        body {
+            font-family: "Inter", sans-serif;
+        }
+
+        .fade-up {
+            animation: fadeUp 0.8s ease-out;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+
+</head>
+
+
+<body class="bg-cream-bg text-gray-800">
+
+    <main
+        class="min-h-screen flex items-center justify-center px-5 py-20"
+    >
+
+        <div
+            class="max-w-3xl w-full text-center fade-up"
+        >
+
+            <!-- SUCCESS ICON -->
+
+            <div
+                class="inline-flex items-center justify-center w-24 h-24 rounded-full bg-soft-beige mb-8"
+            >
+
+                <span
+                    class="material-symbols-outlined text-primary text-6xl"
+                >
+                    check_circle
+                </span>
+
+            </div>
+
+
+            <!-- THANK YOU TITLE -->
+
+            <h1
+                class="font-montserrat text-4xl md:text-5xl font-bold text-sage-deep mb-6"
+            >
+                Thank You, Message Received!
+            </h1>
+
+
+            <!-- MESSAGE -->
+
+            <p
+                class="text-lg text-gray-600 max-w-xl mx-auto mb-10 leading-relaxed"
+            >
+                Your message has been sent successfully.
+                I typically respond within 24 business hours.
+                I look forward to connecting and discussing how I can support your goals.
+            </p>
+
+
+            <!-- BACK TO PORTFOLIO BUTTON -->
+
+            <a
+                href="https://cjorilyn-29.github.io/jorilyn-portfolio/"
+                class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-primary text-white font-semibold hover:bg-sage-deep transition-all duration-300"
+            >
+
+                <span
+                    class="material-symbols-outlined"
+                >
+                    arrow_back
+                </span>
+
+                Back to Home
+
+            </a>
+
+
+            <!-- FOOTER -->
+
+            <div
+                class="mt-20 border-t border-gray-200 pt-10"
+            >
+
+                <p
+                    class="text-sm text-gray-500"
+                >
+                    © 2026 Jorilyn Cardenas. All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>

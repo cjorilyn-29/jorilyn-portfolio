@@ -1,0 +1,937 @@
+<!-- Jorilyn Cardenas | Personal Portfolio -->
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <title>Jorilyn Cardenas | Premium Virtual Assistant</title>
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet"
+    >
+
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#496251",
+                        "cream-bg": "#FDFCF8",
+                        "gold-leaf": "#E5C66B",
+                        "sage-deep": "#5B6E61",
+                        "soft-beige": "#F2EFE9",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#191c1a",
+                        "on-surface-variant": "#424843"
+                    },
+
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1.5rem",
+                        "full": "9999px"
+                    },
+
+                    spacing: {
+                        "section-gap-lg": "120px",
+                        "container-max": "1200px",
+                        "margin-mobile": "20px",
+                        "section-gap-md": "80px",
+                        "gutter": "24px"
+                    },
+
+                    fontFamily: {
+                        "display-lg": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+
+                    fontSize: {
+                        "display-lg": [
+                            "48px",
+                            {
+                                lineHeight: "1.1",
+                                letterSpacing: "-0.02em",
+                                fontWeight: "700"
+                            }
+                        ],
+
+                        "headline-lg": [
+                            "32px",
+                            {
+                                lineHeight: "1.2",
+                                fontWeight: "600"
+                            }
+                        ],
+
+                        "headline-md": [
+                            "24px",
+                            {
+                                lineHeight: "1.3",
+                                fontWeight: "600"
+                            }
+                        ],
+
+                        "body-lg": [
+                            "18px",
+                            {
+                                lineHeight: "1.6"
+                            }
+                        ],
+
+                        "body-md": [
+                            "16px",
+                            {
+                                lineHeight: "1.6"
+                            }
+                        ],
+
+                        "label-md": [
+                            "14px",
+                            {
+                                lineHeight: "1.4",
+                                fontWeight: "600"
+                            }
+                        ]
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24;
+        }
+
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s ease-out;
+        }
+
+        .reveal-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .tinted-shadow {
+            box-shadow: 0 20px 40px -15px rgba(91, 110, 97, 0.1);
+        }
+    </style>
+</head>
+
+<body class="bg-cream-bg text-on-surface">
+
+    <!-- HEADER -->
+
+    <header class="bg-cream-bg/90 backdrop-blur-md sticky top-0 z-50">
+
+        <nav class="flex justify-between items-center w-full px-margin-mobile md:px-gutter max-w-container-max mx-auto h-20">
+
+            <div class="text-headline-md font-display-lg font-bold text-sage-deep">
+                Jorilyn Cardenas
+            </div>
+
+            <div class="hidden md:flex items-center gap-8">
+
+                <a class="text-on-surface-variant text-label-md hover:text-gold-leaf" href="#about">
+                    About
+                </a>
+
+                <a class="text-on-surface-variant text-label-md hover:text-gold-leaf" href="#services">
+                    Services
+                </a>
+
+                <a class="text-on-surface-variant text-label-md hover:text-gold-leaf" href="#experience">
+                    Experience
+                </a>
+
+                <a class="text-on-surface-variant text-label-md hover:text-gold-leaf" href="#portfolio">
+                    Portfolio
+                </a>
+
+            </div>
+
+            <a
+                class="hidden md:inline-flex items-center justify-center px-8 py-3 rounded-full bg-primary text-on-primary"
+                href="#contact"
+            >
+                Hire Me
+            </a>
+
+            <button
+                class="md:hidden text-primary p-2"
+                type="button"
+                onclick="document.getElementById('mobile-menu').classList.toggle('hidden')"
+            >
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+
+        </nav>
+
+        <div
+            class="hidden md:hidden bg-cream-bg border-t border-soft-beige px-margin-mobile py-6 flex flex-col gap-4"
+            id="mobile-menu"
+        >
+
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#experience">Experience</a>
+            <a href="#portfolio">Portfolio</a>
+
+            <a
+                class="mt-4 bg-primary text-on-primary py-3 rounded-full text-center"
+                href="#contact"
+            >
+                Hire Me
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="relative pt-12 pb-section-gap-md md:pt-24 md:pb-section-gap-lg">
+
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter grid md:grid-cols-2 gap-16 items-center">
+
+                <div class="reveal-on-scroll visible">
+
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gold-leaf/10 text-primary font-label-md text-label-md mb-6">
+
+                        <span class="w-2 h-2 rounded-full bg-gold-leaf animate-pulse"></span>
+
+                        Available for Remote Opportunities
+
+                    </div>
+
+                    <h1 class="font-display-lg text-display-lg text-primary mb-6">
+
+                        Helping You Stay
+
+                        <span class="text-gold-leaf">
+                            Organized
+                        </span>,
+
+                        Productive &amp; Focused
+
+                    </h1>
+
+                    <p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-lg">
+
+                        Hi, I’m Jorilyn — a Virtual Assistant, Client Relations Professional, and Social Media Manager helping busy business owners manage their daily operations, content, clients, and administrative workload.
+
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+
+                        <a
+                            class="px-10 py-4 rounded-full bg-primary text-on-primary text-center"
+                            href="#contact"
+                        >
+                            Let’s Work Together
+                        </a>
+
+                        <a
+                            class="px-10 py-4 rounded-full border border-primary text-primary text-center"
+                            href="#experience"
+                        >
+                            View My Experience
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="relative reveal-on-scroll visible">
+
+                    <div class="relative z-10 w-full aspect-square md:aspect-[4/5] rounded-2xl overflow-hidden tinted-shadow border-8 border-white">
+
+                        <img
+                            class="w-full h-full object-cover"
+                            alt="Jorilyn Cardenas"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIuqp0hVWeEiON3hffQ_4MtC_12-JBvD4DJUeGxjZz6dOWPTSWI7f6C9j5-Ue2L0_-FyMZWCoIvCW4h_FZ_dhusy9G29MSpgxYkOmBjHm4ZaFbe-CnbA2_YtPOv1bY5Qq4s4AxtLM_v0s2d_xFJxrBoLjtxfVtIK_qsj-B7VTmdOeK3PNtxNFAtAC6LolkyybUKWIX1AzMzS9yplMH_hNbyZRnReuDxyPBDOQ_2OfzN4ugM5NfyMBXYSrS5ExGKfHy_g"
+                        >
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+
+        <section class="py-section-gap-md bg-soft-beige" id="about">
+
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+
+                    <div>
+
+                        <div class="grid grid-cols-2 gap-4">
+
+                            <div class="space-y-4">
+
+                                <div class="bg-white p-8 rounded-2xl tinted-shadow">
+
+                                    <span class="text-display-lg font-display-lg text-gold-leaf">
+                                        5+
+                                    </span>
+
+                                    <p class="text-label-md text-on-surface-variant">
+                                        Years Experience
+                                    </p>
+
+                                </div>
+
+                                <div class="bg-primary p-8 rounded-2xl text-on-primary">
+
+                                    <span class="text-display-lg font-display-lg">
+                                        100%
+                                    </span>
+
+                                    <p class="text-label-md">
+                                        Reliability Rate
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="pt-8">
+
+                                <div class="bg-white p-8 rounded-2xl tinted-shadow">
+
+                                    <span class="text-display-lg font-display-lg text-sage-deep">
+                                        50+
+                                    </span>
+
+                                    <p class="text-label-md text-on-surface-variant">
+                                        Clients Supported
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div>
+
+                        <h2 class="font-headline-lg text-headline-lg text-primary mb-6">
+                            Your Reliable Virtual Support Partner
+                        </h2>
+
+                        <p class="text-body-md text-on-surface-variant mb-4">
+
+                            In the fast-paced world of entrepreneurship, detail-oriented support isn't just a luxury—it’s the foundation of growth.
+
+                        </p>
+
+                        <p class="text-body-md text-on-surface-variant">
+
+                            I specialize in administrative support, client relations, social media management, e-commerce, and content support.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICES -->
+
+        <section class="py-section-gap-lg" id="services">
+
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+
+                <div class="text-center mb-16">
+
+                    <h2 class="font-headline-lg text-headline-lg text-primary mb-4">
+                        Strategic Virtual Services
+                    </h2>
+
+                    <p class="text-body-lg text-on-surface-variant">
+                        Tailored support designed to help your business operate at peak efficiency.
+                    </p>
+
+                </div>
+
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <div class="bg-white p-8 rounded-2xl tinted-shadow">
+                        <h3 class="font-headline-md text-headline-md text-primary mb-4">
+                            Admin Support
+                        </h3>
+
+                        <p class="text-on-surface-variant">
+                            Email &amp; Calendar Management<br>
+                            Data Entry &amp; Organization<br>
+                            File Management
+                        </p>
+                    </div>
+
+
+                    <div class="bg-white p-8 rounded-2xl tinted-shadow">
+                        <h3 class="font-headline-md text-headline-md text-primary mb-4">
+                            Client Relations
+                        </h3>
+
+                        <p class="text-on-surface-variant">
+                            Customer Support<br>
+                            Client Onboarding<br>
+                            Meeting Coordination
+                        </p>
+                    </div>
+
+
+                    <div class="bg-white p-8 rounded-2xl tinted-shadow">
+                        <h3 class="font-headline-md text-headline-md text-primary mb-4">
+                            Social Media Management
+                        </h3>
+
+                        <p class="text-on-surface-variant">
+                            Content Scheduling<br>
+                            Community Engagement<br>
+                            Strategy Planning
+                        </p>
+                    </div>
+
+
+                    <div class="bg-white p-8 rounded-2xl tinted-shadow">
+                        <h3 class="font-headline-md text-headline-md text-primary mb-4">
+                            Content &amp; SEO
+                        </h3>
+
+                        <p class="text-on-surface-variant">
+                            Blog Writing<br>
+                            SEO Optimization<br>
+                            WordPress Updates
+                        </p>
+                    </div>
+
+
+                    <div class="bg-white p-8 rounded-2xl tinted-shadow">
+                        <h3 class="font-headline-md text-headline-md text-primary mb-4">
+                            E-commerce
+                        </h3>
+
+                        <p class="text-on-surface-variant">
+                            Product Listings<br>
+                            Etsy &amp; Amazon Support<br>
+                            Order Coordination
+                        </p>
+                    </div>
+
+
+                    <div class="bg-white p-8 rounded-2xl tinted-shadow">
+                        <h3 class="font-headline-md text-headline-md text-primary mb-4">
+                            Lead Generation
+                        </h3>
+
+                        <p class="text-on-surface-variant">
+                            Target Market Research<br>
+                            Email Outreach<br>
+                            Lead Qualification
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPERIENCE -->
+
+        <section class="py-section-gap-md bg-soft-beige" id="experience">
+
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+
+                <div class="text-center mb-16">
+
+                    <h2 class="font-headline-lg text-headline-lg text-primary mb-4">
+                        Career Journey
+                    </h2>
+
+                    <p class="text-body-lg text-on-surface-variant">
+                        Building expertise across diverse domains.
+                    </p>
+
+                </div>
+
+
+                <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+
+                    <div class="bg-white p-8 rounded-2xl tinted-shadow">
+
+                        <span class="text-gold-leaf font-bold">
+                            Current
+                        </span>
+
+                        <h3 class="font-headline-md text-primary mt-2">
+                            Senior Virtual Assistant
+                        </h3>
+
+                        <p class="text-on-surface-variant mt-3">
+                            Administrative systems and executive support.
+                        </p>
+
+                    </div>
+
+
+                    <div class="bg-white p-8 rounded-2xl tinted-shadow">
+
+                        <span class="text-sage-deep font-bold">
+                            2022 - 2023
+                        </span>
+
+                        <h3 class="font-headline-md text-primary mt-2">
+                            Client Relations Manager
+                        </h3>
+
+                        <p class="text-on-surface-variant mt-3">
+                            Managed client communication and agency support.
+                        </p>
+
+                    </div>
+
+
+                    <div class="bg-white p-8 rounded-2xl tinted-shadow">
+
+                        <span class="text-sage-deep font-bold">
+                            2021 - 2022
+                        </span>
+
+                        <h3 class="font-headline-md text-primary mt-2">
+                            E-commerce Specialist
+                        </h3>
+
+                        <p class="text-on-surface-variant mt-3">
+                            Managed Etsy and Amazon seller operations.
+                        </p>
+
+                    </div>
+
+
+                    <div class="bg-white p-8 rounded-2xl tinted-shadow">
+
+                        <span class="text-sage-deep font-bold">
+                            2020 - 2021
+                        </span>
+
+                        <h3 class="font-headline-md text-primary mt-2">
+                            Content &amp; WordPress Support
+                        </h3>
+
+                        <p class="text-on-surface-variant mt-3">
+                            SEO content creation and WordPress management.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PORTFOLIO -->
+
+        <section class="py-section-gap-lg" id="portfolio">
+
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+
+                <h2 class="font-headline-lg text-headline-lg text-primary mb-4">
+                    Success Stories
+                </h2>
+
+                <p class="text-body-lg text-on-surface-variant mb-12">
+                    A glimpse into the diverse projects and operational improvements I've delivered.
+                </p>
+
+
+                <div class="grid md:grid-cols-3 gap-8">
+
+                    <div class="bg-white p-8 rounded-2xl tinted-shadow">
+
+                        <span class="text-gold-leaf font-bold">
+                            SOCIAL MEDIA
+                        </span>
+
+                        <h3 class="font-headline-md text-primary mt-4">
+                            Brand Refresh &amp; Content Strategy
+                        </h3>
+
+                    </div>
+
+
+                    <div class="bg-white p-8 rounded-2xl tinted-shadow">
+
+                        <span class="text-gold-leaf font-bold">
+                            CANVA DESIGN
+                        </span>
+
+                        <h3 class="font-headline-md text-primary mt-4">
+                            Investment Pitch Deck Design
+                        </h3>
+
+                    </div>
+
+
+                    <div class="bg-white p-8 rounded-2xl tinted-shadow">
+
+                        <span class="text-gold-leaf font-bold">
+                            ADMIN MANAGEMENT
+                        </span>
+
+                        <h3 class="font-headline-md text-primary mt-4">
+                            Client Communication &amp; Admin Support
+                        </h3>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="py-section-gap-lg bg-soft-beige" id="contact">
+
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+
+                <div class="grid lg:grid-cols-2 gap-16 items-start">
+
+                    <div>
+
+                        <h2 class="font-headline-lg text-headline-lg text-primary mb-6">
+                            Ready to Get More Done Without Doing Everything Yourself?
+                        </h2>
+
+                        <p class="text-body-lg text-on-surface-variant mb-10">
+
+                            I'm currently accepting new clients for remote administrative and strategic support. Let’s discuss how I can help you reclaim your time and scale your business.
+
+                        </p>
+
+
+                        <div class="flex items-center gap-4">
+
+                            <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+
+                                <span class="material-symbols-outlined">
+                                    mail
+                                </span>
+
+                            </div>
+
+                            <a
+                                href="mailto:cjorilyn@gmail.com"
+                                class="text-body-md"
+                            >
+                                cjorilyn@gmail.com
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="bg-white p-8 md:p-10 rounded-2xl tinted-shadow">
+
+                        <!-- CORRECT FORMSUBMIT FORM -->
+
+                        <form
+                            class="space-y-6"
+                            action="https://formsubmit.co/cjorilyn@gmail.com"
+                            method="POST"
+                        >
+
+                            <input
+                                type="hidden"
+                                name="_next"
+                                value="https://cjorilyn-29.github.io/jorilyn-portfolio/thank-you.html"
+                            >
+
+                            <input
+                                type="hidden"
+                                name="_subject"
+                                value="New Portfolio Inquiry - Jorilyn Cardenas"
+                            >
+
+                            <input
+                                type="hidden"
+                                name="_template"
+                                value="table"
+                            >
+
+                            <input
+                                type="hidden"
+                                name="_url"
+                                value="https://cjorilyn-29.github.io/jorilyn-portfolio/"
+                            >
+
+
+                            <div class="grid md:grid-cols-2 gap-6">
+
+                                <div class="space-y-2">
+
+                                    <label
+                                        for="name"
+                                        class="text-label-md font-label-md text-on-surface-variant"
+                                    >
+                                        Full Name
+                                    </label>
+
+                                    <input
+                                        id="name"
+                                        class="w-full bg-soft-beige border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20"
+                                        placeholder="Your Name"
+                                        type="text"
+                                        name="name"
+                                        required
+                                    >
+
+                                </div>
+
+
+                                <div class="space-y-2">
+
+                                    <label
+                                        for="email"
+                                        class="text-label-md font-label-md text-on-surface-variant"
+                                    >
+                                        Email Address
+                                    </label>
+
+                                    <input
+                                        id="email"
+                                        class="w-full bg-soft-beige border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20"
+                                        placeholder="email@example.com"
+                                        type="email"
+                                        name="email"
+                                        required
+                                    >
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="space-y-2">
+
+                                <label
+                                    for="service"
+                                    class="text-label-md font-label-md text-on-surface-variant"
+                                >
+                                    Service Interest
+                                </label>
+
+                                <select
+                                    id="service"
+                                    class="w-full bg-soft-beige border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20"
+                                    name="service"
+                                    required
+                                >
+
+                                    <option value="" disabled selected>
+                                        Select a service
+                                    </option>
+
+                                    <option value="Administrative Support">
+                                        Administrative Support
+                                    </option>
+
+                                    <option value="Social Media Management">
+                                        Social Media Management
+                                    </option>
+
+                                    <option value="E-commerce Management">
+                                        E-commerce Management
+                                    </option>
+
+                                    <option value="Client Relations">
+                                        Client Relations
+                                    </option>
+
+                                    <option value="Other / Not Sure">
+                                        Other / Not Sure
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="space-y-2">
+
+                                <label
+                                    for="message"
+                                    class="text-label-md font-label-md text-on-surface-variant"
+                                >
+                                    Project Details
+                                </label>
+
+                                <textarea
+                                    id="message"
+                                    class="w-full bg-soft-beige border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20"
+                                    placeholder="How can I help you today?"
+                                    rows="4"
+                                    name="message"
+                                    required
+                                ></textarea>
+
+                            </div>
+
+
+                            <button
+                                class="w-full py-4 bg-primary text-on-primary rounded-xl font-headline-md text-label-md hover:bg-sage-deep transition-all shadow-md"
+                                type="submit"
+                            >
+                                Send Message
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="bg-primary text-white">
+
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter py-12 flex flex-col md:flex-row justify-between items-center gap-6">
+
+            <div>
+
+                <div class="text-headline-md font-display-lg font-bold">
+                    Jorilyn Cardenas
+                </div>
+
+                <p class="text-sm opacity-70 mt-2">
+                    © 2026 Jorilyn Cardenas. All rights reserved.
+                </p>
+
+            </div>
+
+
+            <div class="flex gap-8">
+
+                <a href="#">
+                    LinkedIn
+                </a>
+
+                <a href="#">
+                    Instagram
+                </a>
+
+                <a href="mailto:cjorilyn@gmail.com">
+                    Email
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script>
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+
+            entries.forEach((entry) => {
+
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                }
+
+            });
+
+        }, observerOptions);
+
+
+        document
+            .querySelectorAll(".reveal-on-scroll")
+            .forEach((element) => {
+                observer.observe(element);
+            });
+
+
+        window.addEventListener("scroll", () => {
+
+            const header = document.querySelector("header");
+            const nav = header.querySelector("nav");
+
+            if (window.scrollY > 50) {
+
+                header.classList.add("shadow-sm");
+
+                nav.classList.remove("h-20");
+                nav.classList.add("h-16");
+
+            } else {
+
+                header.classList.remove("shadow-sm");
+
+                nav.classList.remove("h-16");
+                nav.classList.add("h-20");
+
+            }
+
+        });
+    </script>
+
+</body>
+
+</html>
